@@ -3,7 +3,7 @@
  "package": "mailtrap",
  "version": "1.0.0",
  "title": "مكتبة mailtrap للغة APL",
- "description": "مكتبة mailtrap للغة APL. كلمات عربية للغة APL تلف حزمة mailtrap.",
+ "description": "اختبار البريد عبر Mailtrap بأسماء عربية: القوالب وإلغاء التتبّع.",
  "entry": "mailtrap_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
